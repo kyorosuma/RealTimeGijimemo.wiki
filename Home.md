@@ -1,12 +1,12 @@
 Welcome to the RealTimeGijimemo wiki!
 
 20241112記述
+
+pyバージョン3.12.4
+※3.13は使用できない模様
+
 以下のアプリをダウンロードする必要がある。
-pip install flask
-pip install sounddevice
-pip install scipy
-pip install openai-whisper
-pip install numpy
+pip install Flask sounddevice scipy openai-whisper numpy
 
 動作について
 1.app.pyでアプリ起動
